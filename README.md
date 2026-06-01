@@ -1,5 +1,7 @@
 # Calm Compass · 静心罗盘 ✦
 
+![calm-compass — a calm, guided breathing companion](docs/hero.svg)
+
 A calm, guided **breathing app**. Follow a softly glowing orb — expand as you breathe in, settle as you breathe out — through proven patterns like **box breathing**, **4-7-8**, and **coherent breathing**. Runs entirely in your browser.
 
 > 一个安静的引导式**呼吸 App**。跟着一颗柔和发光的球 —— 吸气时扩张、呼气时收回 —— 练习箱式呼吸、4-7-8、共振呼吸等成熟节律。纯浏览器运行,数据不出本地。
